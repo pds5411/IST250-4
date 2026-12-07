@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro to Routing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  </head>
+  <body>
+    <div class="container mt-4">
+      <a href="../index.html" class="btn btn-outline-primary btn-sm mb-3">Home</a>
+
+      <h1 class="mb-3">Introduction to Routing</h1>
+
+      <img src="home-router.jpg" alt="Home router" class="img-fluid rounded mb-3">
+
+      <p class="lead">
+        <h2><b>Routing Basics</b><br></h2>
+          <ul>
+            <li><strong>WAN (Wide Area Network) Port:</strong> This is the "Internet" port on your router. It connects to your modem and receives an IP address from your ISP. This is your home's public address on the internet.</li>
+            <li><strong>LAN (Local Area Network) Ports &amp; Wi-Fi:</strong> These are the connections for your private devices. The router assigns a Private IP Address (e.g., 192.168.1.50) to each device inside your home. Devices on your LAN cannot talk directly to the internet.</li>
+            <li><strong>NAT (Network Address Translation):</strong> This is the most critical function for home routing. Since you only get one public IP address from your ISP, NAT allows all your home devices (phones, laptops, TVs) to share that one public address to access the internet. The router keeps track of which device requested what data.</li>
+            <li><strong>DHCP (Dynamic Host Configuration Protocol):</strong> When you connect to Wi-Fi, your router automatically hands out an IP address, subnet mask, and default gateway information to your device. This is why you don't have to configure network settings manually.</li>
+            <li><strong>Default Gateway:</strong> Your computer's "exit sign." For any device on your home network, the Default Gateway is the router's private LAN IP address. When a device wants to send traffic outside the home, it sends it to the Default Gateway (router), which then uses NAT and its routing table to send it out the WAN port.</li>
+          </ul>
+      </p>
+    </div>
+  </body>
+  <footer class="py-5 bg-dark">
+            <div class="container px-5"><p class="m-0 text-center text-white">IST 250 - Final Project</p></div>
+        </footer>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+</html>
